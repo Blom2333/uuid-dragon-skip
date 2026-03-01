@@ -3,13 +3,13 @@
 	"id": "uuiddragonskip",
 	"version": "${version}",
 	"name": "UUID Dragon Skip",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Manipulate the UUID of ender dragon to the same as Player's and skip the end fight",
 	"authors": [
-		"Me!"
+		"Blom"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Blom2333/uuid-dragon-skip"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/uuiddragonskip/icon.png",
@@ -25,7 +25,6 @@
 	"depends": {
 		"fabricloader": ">=0.18.4",
 		"minecraft": "~1.16.1",
-		"java": ">=8",
-		"fabric": "*"
+		"java": ">=8"
 	}
 }

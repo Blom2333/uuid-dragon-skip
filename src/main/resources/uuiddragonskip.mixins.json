@@ -3,7 +3,7 @@
 	"package": "com.minecrafttas.uuiddragonskip.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [
-		"ExampleMixin"
+      "MixinEndDragonFight"
 	],
 	"injectors": {
 		"defaultRequire": 1
